@@ -1,0 +1,83 @@
+{
+  "type": "bubble",
+  "hero": {
+    "type": "image",
+    "url": "https://images.unsplash.com/photo-1591073113125-e46713c829ed?auto=format&fit=crop&w=1000&q=80",
+    "size": "full",
+    "aspectRatio": "20:13",
+    "aspectMode": "cover",
+    "action": {
+      "type": "uri",
+      "uri": "https://hotsy.tw/"
+    }
+  },
+  "body": {
+    "type": "box",
+    "layout": "vertical",
+    "contents": [
+      {
+        "type": "text",
+        "text": "炎果 YANGAO",
+        "weight": "bold",
+        "color": "#E67E22",
+        "size": "sm"
+      },
+      {
+        "type": "text",
+        "text": "夏日消暑｜古法芒果青",
+        "weight": "bold",
+        "size": "xl",
+        "margin": "md"
+      },
+      {
+        "type": "text",
+        "text": "嚴選在地土芒果，酸甜脆口，每一口都是初戀的滋味！",
+        "size": "xs",
+        "color": "#666666",
+        "wrap": true,
+        "margin": "md"
+      },
+      {
+        "type": "separator",
+        "margin": "lg"
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "margin": "lg",
+        "spacing": "sm",
+        "contents": [
+          {
+            "type": "text",
+            "text": "單罐裝 - NT$ 180",
+            "size": "sm",
+            "color": "#2C3E50",
+            "weight": "bold"
+          },
+          {
+            "type": "text",
+            "text": "預購優惠：滿 10 罐免運費",
+            "size": "xs",
+            "color": "#FF4500"
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "type": "box",
+    "layout": "vertical",
+    "contents": [
+      {
+        "type": "button",
+        "action": {
+          "type": "uri",
+          "label": "立即預購芒果青",
+          "uri": "https://hotsy.tw/"
+        },
+        "style": "primary",
+        "color": "#2ECC71" 
+      }
+    ]
+  }
+}
